@@ -5,8 +5,8 @@ module CLA4(
     input wire Cin,
     output wire [3:0] Sum,
     output wire Cout,
-    output wire G_Gruop,
-    output wire P_Gruop
+    output wire G_Group,
+    output wire P_Group
 );
 
 wire [3:0] G;
@@ -26,8 +26,8 @@ LCU4bit lcu_inst (
        .G (G),
        .P (P),
        .Cin (Cin),
-       .G_Gruop (G_Gruop),
-       .P_Gruop (P_Gruop),
+       .G_Group (G_Group),
+       .P_Group (P_Group),
        .Cout (Cout)
 );
 
